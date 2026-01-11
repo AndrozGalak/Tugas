@@ -1,0 +1,176 @@
+/* Reset dan dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #002147; /* biru tua */
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 4px solid #d4af37; /* emas */
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Navigasi */
+nav {
+  background-color: #003366;
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  font-weight: bold;
+  font-family: 'Arial', sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #001f3f;
+  border-radius: 5px;
+}
+
+/* Jumbotron */
+.jumbotron {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/mojokerto1.jpg') no-repeat center center/cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+}
+
+.jumbotron h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.jumbotron p {
+  font-size: 1.2em;
+}
+
+/* Konten */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  margin-top: 30px;
+  border-radius: 6px;
+}
+
+.container h2, .container h3 {
+  color: #002147;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 5px;
+}
+
+/* Galeri */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  border-radius: 8px;
+  border: 3px solid #ccc;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Formulir */
+form {
+  background-color: #f1f1f1;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input, form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+form input[type="submit"] {
+  background-color: #002147;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+  background-color: #00152b;
+}
+
+/* Footer */
+footer {
+  background-color: #002147;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  margin-top: 40px;
+  font-size: 0.9em;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .jumbotron {
+    padding: 60px 20px;
+  }
+
+  .jumbotron h2 {
+    font-size: 2em;
+  }
+}

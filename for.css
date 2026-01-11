@@ -1,0 +1,137 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Background gradasi dinamis */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Memastikan semua elemen berada di tengah secara horizontal */
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    text-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Container Form menggunakan Glassmorphism */
+form {
+    width: 100%;
+    max-width: 650px;
+}
+
+table {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 15px;
+    border: none !important; /* Menghilangkan border=1 dari HTML */
+}
+
+/* Reset border default dari atribut HTML */
+table, tr, td {
+    border: none !important;
+}
+
+td {
+    padding: 8px 15px;
+}
+
+label {
+    font-weight: 600;
+    color: #4a5568;
+}
+
+/* Input Styling */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+    background: #fff;
+}
+
+/* Checkbox & Radio Alignment */
+input[type="radio"], input[type="checkbox"] {
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+/* Button Container & Buttons */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+    margin: 0 10px;
+}
+
+button[type="submit"] {
+    background: #667eea;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+button[type="reset"] {
+    background: #edf2f7;
+    color: #4a5568;
+}
+
+button[type="reset"]:hover {
+    background: #e2e8f0;
+}
+
+/* Tombol Home di Tengah */
+a[href="index.html"] {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    color: white;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 30px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+a[href="index.html"]:hover {
+    background: white;
+    color: #667eea;
+    transform: translateY(-2px);
+}
